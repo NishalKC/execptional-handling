@@ -1,0 +1,1 @@
+File handling in Python allows you to create, read, update, and delete files permanently on your storage system. Python manages this through the built-in open() function, which creates a file object to stream data between your script and the file system

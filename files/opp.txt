@@ -1,0 +1,1 @@
+Object-Oriented Programming (OOP) in Python is a programming paradigm that organizes code around structured objects and classes rather than functions and logic alone. It is designed to model real-world entities, make code reusable (keeping it DRY), and manage large software applications effectivel
